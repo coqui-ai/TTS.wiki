@@ -1,4 +1,4 @@
-## TTS Dataset
+## Public TTS Dataset
 :frog:TTS requires a dataset with audio files and their corresponding transcripts. The advantage of :frog:TTS architecture is that you do not need to align transcriptions with the audio since the model is able to learn the alignment itself. Some of the known open-datasets are given below.
 
 ### English
