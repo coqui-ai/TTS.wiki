@@ -1,7 +1,5 @@
-Make sure you visit [this](https://discourse.mozilla.org/t/custom-voice-tts-not-learning/40897/10) great thread by @aolney, if you are creating your own dataset.
-
 ## TTS Dataset
-TTS requires a dataset with audio files and their corresponding transcripts. The advantage of TTS architecture is that you do not need to align transcriptions with the audio since the model is able to learn the alignment itself. Some of the known open-datasets are given below.
+:frog:TTS requires a dataset with audio files and their corresponding transcripts. The advantage of :frog:TTS architecture is that you do not need to align transcriptions with the audio since the model is able to learn the alignment itself. Some of the known open-datasets are given below.
 
 ### English
 * [LJSpeech](https://keithito.com/LJ-Speech-Dataset/)
@@ -24,7 +22,7 @@ TTS requires a dataset with audio files and their corresponding transcripts. The
 * **Naturalness of recordings**. Your model learns whatever is in your dataset. Therefore, if you like to hear a voice as naturally as possible with all the tone and pitch differences, for instance with different punctuations, your dataset should also accommodate similar attributes. 
 
 ## Preprocessing Dataset
-If you like to use a bespoken dataset, you might like to perform a couple of quality checks before training. TTS provides a couple of notebooks (CheckSpectrograms, AnalyzeDataset) to expedite this part for you.
+If you like to use a bespoken dataset, you might like to perform a couple of quality checks before training. :frog:TTS provides a couple of notebooks (CheckSpectrograms, AnalyzeDataset) to expedite this part for you.
 
 * **AnalyzeDataset** is for checking dataset distribution in terms of the clip and transcript lengths. It is good to find outlier instances (too long, short text but long voice clip, etc.)and remove them before training. Keep in mind that, we like to have a good balance between long and short clips to prevent any kind of bias in training. If you have only short clips (1-3 secs), then your model might suffer from long sentences in the inference time and if your instances are long, then it might not learn the alignment or might take too long to train the model.
 
@@ -36,7 +34,7 @@ Another important practical detail is the quantization of voice clips. If your d
 ## Setting up Dataloader
 Before training, you need to make sure that the data loader (TTSDataset.py) is compatible with your dataset. In general, it'd be enough for any dataset, unless you have something specific to consider. Then, it is better to take a look at it and edit necessarily.
 
-If the data loaded looks fine, then you need to implement a preprocessor for your own dataset in [dataset/preprocess.py](https://github.com/mozilla/TTS/blob/master/datasets/preprocess.py). There are already some example preprocessors for most of the open-datasets.
+If the data loaded looks fine, then you need to implement a preprocessor for your own dataset in [dataset/preprocess.py](https://github.com/coqui-ai/TTS/blob/master/datasets/preprocess.py). There are already some example preprocessors for most of the open-datasets.
 
 ## Setting up config.json
 ```config.json``` is the configuration file for everything about your model and training. After you are comfortable with all the previous steps, you need to fill the dataset related parameters in this file. We try to keep ```config.json``` as descriptive as possible. Follow the comments there to have a better understanding of the parameters.
