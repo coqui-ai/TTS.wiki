@@ -1,4 +1,4 @@
-Based on our latest MOS study, TTS is able to achieve on par performance with any other solution. However, it is also shown that the quality of the dataset is an important part of TTS. Therefore, it is worth to find a good resource or even record your own dataset, if you like to peak the TTS performance. 
+Based on our latest MOS study, :frog: TTS is able to achieve on par performance with any other solution. However, it is also shown that the quality of the dataset is an important part of :frog: TTS. Therefore, it is worth to find a good resource or even record your own dataset, if you like to peak the :frog: TTS performance. 
 
 ### Models
 * Judy Wave1: Tacotron + WaveRNN
