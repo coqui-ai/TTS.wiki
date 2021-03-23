@@ -3,7 +3,7 @@
 ## Colab Tutorials
 * [Training :frog: TTS with LJSpeech](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
 * [Converting Tacotron2 from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
-* [Using TorchHub for TTS](https://colab.research.google.com/drive/1iAe7ZdxjUIuN6V4ooaCt0fACEGKEn7HW?usp=sharing)
+* [Using Coqui TTS synthesizer through TorchHub](https://colab.research.google.com/drive/1iAe7ZdxjUIuN6V4ooaCt0fACEGKEn7HW?usp=sharing)
 
 ## Colab Notebooks for Speech Synthesis
 * English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1tKHSI20kRlOL0PSA8mCVJQIrgRIswg0F?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
