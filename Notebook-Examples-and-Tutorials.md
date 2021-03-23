@@ -1,5 +1,5 @@
 # Colab Notebook Examples
-* [Training MozillaTTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
+* [Training :frog: TTS with LJSpeech[2]](https://gist.github.com/erogol/97516ad65b44dbddb8cd694953187c5b)
 * English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC)](https://colab.research.google.com/drive/1tKHSI20kRlOL0PSA8mCVJQIrgRIswg0F?usp=sharing): On CPU real-time speech synthesis with **PyTorch**
 * English - [LJSpeech + MultiBandMelGAN + Tacotorn2(DDC) TF](https://colab.research.google.com/drive/1LgQpdbgLHjyjTxgs6LHaKH_yl0luxkhT?usp=sharing): On CPU real-time speech synthesis with **Tensorflow 2**
 * [Converting Models from PyTorch to TF and TFLite](https://colab.research.google.com/drive/1RXCK8iNY7rNZRFopCagEjJ74HBgdWUOo?usp=sharing)
