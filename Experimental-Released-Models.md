@@ -26,6 +26,7 @@
 |[WaveRNN models](https://github.com/erogol/WaveRNN)|||go to [repo](https://github.com/erogol/WaveRNN) for the models. (Soon to be deprecated)|
 |[Full-Band MelGAN](https://drive.google.com/drive/folders/1LKAKOWqtUpiWr2Go3j5DFEFpUoQbW24C?usp=sharing)|LibriTTS|c514628|Trained using ```TTS.vocoder```. Generic vocoder that can sample any voice. Sampling rate 24Khz. To use with a different sampling rate follow this [issue](https://github.com/mozilla/TTS/issues/520).|
 |[Universal WaveGrad]()|LibriTTS|[2136433](https://github.com/mozilla/TTS/tree/2136433)|Trained using `TTS.vocoder`. Generic vocoder that can sample any voice. Original Sampling rate 24Khz. To use with a different sampling rate follow this [issue](https://github.com/mozilla/TTS/issues/520).|
+|[Universal HifiGAN](https://drive.google.com/drive/folders/1_TmA2ramp42jhqGhFEn_Vivyo65uH8MV) | LibriTTS | - | |
 
 <br/>
 
